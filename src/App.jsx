@@ -1,4 +1,7 @@
 import React, { useState } from 'react';
+import { Heart } from "lucide-react";
+import HeartFill from 'remixicon-react/HeartFillIcon';
+
 
 const App = () => {
   const [task, setTask] = useState('');
@@ -28,7 +31,8 @@ const App = () => {
 
 
   return (
-    <div className="min-h-screen bg-gray-100 flex items-start justify-center py-12">
+    <div className="flex flex-col min-h-screen bg-gray-100">
+    <div className="flex-1 flex items-start justify-center py-12">
       <div className="flex flex-col lg:flex-row gap-8 w-full max-w-5xl px-4">
        
         <form
@@ -92,8 +96,18 @@ const App = () => {
             </div>
           )}
         </div>
-      </div>
+      </div>  
     </div>
+
+    <footer className="w-full text-black font-semibold py-4 mt-8 flex justify-center items-center text-sm">
+      <p className="flex items-center gap-1">
+        &copy; {new Date().getFullYear()} All rights reserved | Made with{" "}
+        <HeartFill size={16} color="#ff4d4f" /> by Ravi
+      </p>
+    </footer>
+
+    </div>
+    
   );
 };
 
